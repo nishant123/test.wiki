@@ -62,3 +62,5 @@ Now cut header part from Page.tpl.php file & paste it in page.header.inc file & 
 Now paste the given below code in page.tpl file instead of footer part to include footer portion & now check it in browser.
 <?php include('page.footer.inc'); ?>
 
+done
+
