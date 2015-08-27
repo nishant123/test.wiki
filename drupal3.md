@@ -153,3 +153,4 @@ function lc3_clean_preprocess_page(array &$vars) {
       preprocessterm(arg(1));
     }
   }
+done
