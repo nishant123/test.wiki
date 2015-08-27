@@ -407,4 +407,5 @@ comments:
 3)By using var arrlen=n.length; you will get the length of the array
 4) By using forloop we will get the value of each element
 
+done
 
